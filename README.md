@@ -3,7 +3,7 @@
 NetScope is a network monitoring and troubleshooting platform designed to help users understand, monitor, and analyze their network activity through a centralized dashboard.
 
 The project combines a Python-based backend with a React frontend to collect network information and present it in an easy-to-understand interface.
-
+**APPLICATION LIVE AT **-https://netscope-frontend.onrender.com
 ## Features
 
 - **Network Interface Monitoring:** Displays available network adapters, connection status, IP addresses, MAC addresses, and link speeds.
